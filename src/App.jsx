@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import ThreeScene from './components/ThreeScene.jsx';
 import LoginPage from './pages/Login.jsx';
@@ -14,8 +14,9 @@ export default function App() {
         <Route path="/register" element={<><ThreeScene /><div className="auth-shade" /><Header /><RegisterPage /></>} />
         <Route path="/home" element={<><Header /><HomePage /></>} />
         <Route path="/about" element={<><Header /><AboutPage /></>} />
-        <Route path="*" element={<Navigate to="/login" replace />} />
+        <Route path="*" element={<Navigate to="/home" replace />} />
       </Routes>
     </>
   );
 }
+

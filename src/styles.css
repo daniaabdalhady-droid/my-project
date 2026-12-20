@@ -134,3 +134,95 @@ a { color: inherit; }
   object-fit: cover;
   display: block;
 }
+
+/* ===== Milestone 2 additions: recipe ownership, feedback and CRUD form ===== */
+.nav-user {
+  color: #f4e6d6;
+  font-size: 12px;
+  padding: 8px 5px;
+}
+.nav-logout,
+.add-recipe-btn,
+.owner-actions button {
+  border: 1px solid #8b624c;
+  border-radius: 20px;
+  background: #76513e;
+  color: #fff8ef;
+  padding: 8px 14px;
+  cursor: pointer;
+  font: inherit;
+}
+.nav-logout:hover,
+.add-recipe-btn:hover,
+.owner-actions button:hover {
+  background: #5c3d2f;
+}
+.recipe-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 10px 0 18px;
+}
+.recipe-toolbar .result-count { margin: 0; }
+.api-notice, .api-error, .api-state {
+  padding: 11px 14px;
+  margin: 12px 0;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.api-notice { background: #f1e7d9; color: #604632; }
+.api-error, .error-message { background: #f9e2df; color: #8c2f27; }
+.api-state { background: #f5eee5; color: #76513e; }
+.recipe-card-wrap { min-width: 0; }
+.recipe-card-wrap .recipe-card { width: 100%; }
+.owner-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 4px 10px;
+}
+.owner-actions button {
+  padding: 5px 13px;
+  font-size: 11px;
+}
+.owner-actions button:last-child { background: #9b5146; border-color: #9b5146; }
+.recipe-fallback-emoji { font-size: 52px; display: grid; place-items: center; width: 100%; height: 100%; }
+.recipe-form-panel { max-width: 680px; width: min(680px, 94vw); }
+.recipe-editor-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+.recipe-editor-form label {
+  display: grid;
+  gap: 6px;
+  color: #634734;
+  font-size: 13px;
+  font-weight: 600;
+}
+.recipe-editor-form input,
+.recipe-editor-form select,
+.recipe-editor-form textarea {
+  width: 100%;
+  border: 1px solid #d7c4b2;
+  border-radius: 9px;
+  padding: 10px 12px;
+  background: #fffaf4;
+  color: #49332a;
+  font: inherit;
+  font-weight: 400;
+}
+.recipe-editor-form textarea { resize: vertical; }
+.editor-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.recipe-editor-form .submit-btn:disabled { opacity: .65; cursor: wait; }
+@media (max-width: 560px) {
+  .editor-two-columns { grid-template-columns: 1fr; }
+  .recipe-toolbar { align-items: stretch; }
+  .add-recipe-btn { width: 100%; }
+}

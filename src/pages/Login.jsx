@@ -1,12 +1,29 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext.jsx';
 
 export default function LoginPage() {
+  const { login } = useAuth();
+  const navigate = useNavigate();
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [message, setMessage] = useState('');
-  function handleSubmit(event) {
+  const [busy, setBusy] = useState(false);
+
+  async function handleSubmit(event) {
     event.preventDefault();
-    setMessage('Demo complete! Connect an authentication service to sign in.');
+    setMessage('');
+    setBusy(true);
+    try {
+      await login(email, password);
+      navigate('/home');
+    } catch (error) {
+      setMessage(error.message);
+    } finally {
+      setBusy(false);
+    }
   }
+
   return (
     <main className="auth-layout">
       <section className="hero-copy">
@@ -23,15 +40,15 @@ export default function LoginPage() {
         <form onSubmit={handleSubmit}>
           <div className="form-group">
             <label htmlFor="login-email">Email Address</label>
-            <input id="login-email" type="email" placeholder="name@example.com" required />
+            <input id="login-email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="name@example.com" required />
           </div>
           <div className="form-group">
             <label htmlFor="login-password">Password</label>
-            <input id="login-password" type="password" placeholder="Enter password" minLength="6" required />
+            <input id="login-password" type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Enter password" minLength="8" required />
           </div>
-          <button className="submit-btn" type="submit">LOGIN</button>
+          <button className="submit-btn" type="submit" disabled={busy}>{busy ? 'PLEASE WAIT…' : 'LOGIN'}</button>
         </form>
-        {message && <p className="status-message" role="status">{message}</p>}
+        {message && <p className="status-message error-message" role="alert">{message}</p>}
         <p className="switch-text">Don't have an account? <Link to="/register">Create Account</Link></p>
       </section>
       <div className="auth-footer">SWEET BITES · BAKED WITH LOVE</div>
