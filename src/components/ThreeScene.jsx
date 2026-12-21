@@ -71,7 +71,7 @@ export default function ThreeScene() {
     for (let x = -10; x <= 10; x += 1.5) box(0.015, 0.006, 18, material('#d2bba9'), x, 0, 0, false);
     for (let z = -8; z <= 8; z += 1.5) box(18, 0.006, 0.015, material('#d2bba9'), 0, 0, z, false);
 
-    // Cafe walls and decorative trim
+    
     box(15, 7, 0.3, wallPink, 0, 3.4, -4);
     box(0.3, 7, 10, cream, -7.3, 3.4, 0);
     box(0.3, 7, 10, cream, 7.3, 3.4, 0);
@@ -79,7 +79,7 @@ export default function ThreeScene() {
     box(14.5, 0.12, 0.12, wood, 0, 0.3, -3.78);
     for (let x = -6; x <= 6; x += 2) box(0.035, 2.1, 0.045, gold, x, 1.65, -3.79);
 
-    // Sweet Bites wall sign
+    
     box(3.4, 1.05, 0.2, darkWood, 0, 5.15, -3.72);
     box(3.25, 0.92, 0.06, gold, 0, 5.15, -3.59);
     const textCanvas = document.createElement('canvas');
@@ -93,7 +93,7 @@ export default function ThreeScene() {
       new THREE.MeshBasicMaterial({ map: signTexture, transparent: true }));
     sign.position.set(0, 5.15, -3.54); scene.add(sign);
 
-    // Shelves and miniature cakes
+    
     for (const y of [2.4, 3.55]) {
       box(5.1, 0.13, 0.65, wood, -1.5, y, -3.15);
       box(5.1, 0.045, 0.69, gold, -1.5, y - 0.09, -3.15);
@@ -113,7 +113,7 @@ export default function ThreeScene() {
     }
     donut(-2.7, 2.9, -3); donut(-0.3, 2.9, -3); donut(-2.7, 4.05, -3);
 
-    // Counter and glass dessert display
+    
     box(5.6, 1.4, 1.45, wood, -0.1, 0.75, 1.35);
     box(5.75, 0.16, 1.62, marble, -0.1, 1.53, 1.35);
     box(5.3, 0.07, 0.06, gold, -0.1, 0.75, 2.09);
@@ -127,7 +127,7 @@ export default function ThreeScene() {
     box(2.3, 0.035, 0.88, glass, -0.7, 3.14, 1.05);
     cake(-1.35, 2.46, 1, '#dba18a'); cake(-0.65, 2.46, 1, '#e4b77f'); cake(0.05, 2.46, 1, '#bd8075');
 
-    // Coffee machine, cups and warm pendant lights
+    
     box(1.1, 0.75, 0.65, darkWood, 1.8, 2, 1.1);
     box(0.95, 0.18, 0.58, gold, 1.8, 2.47, 1.1);
     box(0.55, 0.3, 0.08, material('#d5c4b6', 0.25, 0.4), 1.8, 2.68, 1.4);
