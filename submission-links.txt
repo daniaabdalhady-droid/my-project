@@ -1,15 +1,21 @@
-Project Title: Sweet Recipes Website
+Project Title: Sweet Bites – Dessert Recipes Website
 
-Student Names and IDs:
+Student 1:
+Name: Dania Omar Abd Alhady
+ID: 2437104
 
-1. Dania Abdulhadi - 2437104
-2. Doha - 2440437
+Student 2:
+Name: Doha Ahmad Ababneh
+ID: 2440437
 
-Public GitHub Repository URL:
+GitHub Repository:
 https://github.com/daniaabdalhady-droid/my-project
 
-Repository Commit Hash:
-6d06da5ec1fc94efe85562527b88b7b59d36580f
+GitHub Commit Hash:
+5f68b13e42a4fa1b62aad49e34c69a360b677fc3
 
-Deployed Front-End URL:
-https://my-project-o2rd.onrender.com
+Deployed Frontend:
+https://sweet-frontend-97tt.onrender.com
+
+Deployed Backend API:
+https://sweet-bites-api.onrender.com/api
