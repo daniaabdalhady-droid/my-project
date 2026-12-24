@@ -1,62 +1,129 @@
-Sweet Recipes Website
+# Sweet Bites – Dessert Recipes Website
 
-1. Project Overview
+## 1. Project Overview
 
-Sweet Recipes is a web application designed to help users explore and discover different dessert recipes through a simple, creative, and user-friendly interface.
+Sweet Bites is a full-stack dessert recipe website that allows users to explore dessert recipes, search and filter recipes, create personal accounts, and manage their own recipes.
 
-Users can browse dessert recipes, search for specific recipes, and sort the displayed recipes.
+The application was developed as an extension of Milestone 1 into a full-stack MERN application for Milestone 2.
 
-2. Main Features
+## 2. Technologies Used
 
-* Browse different dessert recipes.
-* Search for recipes by name.
-* Sort recipes based on selected criteria.
-* Login page.
-* Registration page.
-* About Us page.
-* Responsive design for desktop and mobile devices.
+**Frontend:**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-3. Technologies Used
+**Backend:**
+- Node.js
+- Express.js
+- REST API
 
-* React.js
-* JavaScript
-* HTML
-* CSS
-* React Router
+**Database:**
+- MongoDB Atlas
+- Mongoose
 
-4. Project Structure
+**Authentication and Security:**
+- Session-based authentication
+- HTTP cookies
+- Password hashing
 
-The application is developed as a React Single Page Application (SPA), using reusable functional components and React Hooks.
+**Deployment and Collaboration:**
+- GitHub
+- Render
 
-Recipe information is stored locally as mock data during Milestone 1.
+## 3. Main Features
 
-5. Installation and Setup
+- User registration and login.
+- User logout and session management.
+- Displaying dessert recipes retrieved from MongoDB through the API.
+- Creating new recipes.
+- Editing and deleting personal recipes.
+- Server-side authorization to protect users' recipes.
+- Searching and filtering recipes.
+- Sorting recipes.
+- Responsive user interface for desktop and mobile devices.
 
-To run the project locally:
+## 4. Project Structure
 
-1. Clone the GitHub repository:
-    https://github.com/daniaabdalhady-droid/my-project.git
-2. Navigate to the project folder:
-    cd my-project
-3. Install the required dependencies:
-    npm install
-4. Start the development server:
-    npm run dev
-5. Open the local URL displayed in the terminal.
+The project contains two main parts:
 
-6. Project Team and Contributions
+- **Frontend:** React application located in the root `src` directory.
+- **Backend:** Express application located in the `server` directory, containing models, routes, middleware, and scripts.
 
-Dania
+## 5. Local Setup Instructions
 
-* Developed the Main/Home page/data.
-* Worked on project documentation.
+### Prerequisites
+- Node.js and npm
+- MongoDB Atlas account
+- Git
 
-Doha
+### Frontend Setup
 
-* Developed the Login page.
-* Developed the Registration page.
-* Developed the About Us page.
+1. Clone the repository.
+2. Open the project directory.
+3. Install dependencies:
 
-7. Project Status
+   `npm install`
 
-Milestone 1 – React SPA Prototype
+4. Create a `.env` file in the project root and configure:
+
+   `VITE_API_URL=http://localhost:5000/api`
+
+5. Start the frontend:
+
+   `npm run dev`
+
+### Backend Setup
+
+1. Open a terminal inside the `server` directory.
+2. Install dependencies:
+
+   `npm install`
+
+3. Create a `.env` file inside the `server` directory and configure the following variables:
+
+   - `MONGODB_URI`
+   - `MONGODB_DB`
+   - `PORT`
+   - `SESSION_SECRET`
+   - `CLIENT_ORIGINS`
+
+4. Add your own MongoDB connection string and a secure session secret.
+5. Start the backend:
+
+   `npm run dev`
+
+The backend runs on port 5000 by default.
+
+**Important:** Never upload `.env` files, database credentials, or session secrets to GitHub.
+
+## 6. Deployed Application
+
+- **Frontend:** https://sweet-frontend-97tt.onrender.com
+- **Backend API:** https://sweet-bites-api.onrender.com/api
+- **GitHub Repository:** https://github.com/daniaabdalhady-droid/my-project
+
+## 7. Team Contributions
+
+### Dania Omar Abd Alhady
+
+- Developed the Home page and recipe display functionality.
+- Independently implemented category filtering.
+- Worked on Search and Sort functionality with AI assistance.
+- Contributed to Milestone 2 code development and file modifications.
+- Handled MongoDB Atlas setup, database configuration, React integration, backend setup, and Render deployment.
+- Participated in testing and verifying the deployed application.
+
+### Doha Ahmad Ababneh
+
+- Developed the Login, Registration, and About Us pages in Milestone 1.
+- Participated in Milestone 2 development through the assigned code modifications.
+- Independently tested the deployed application using her own account.
+- Verified the application's functionality.
+
+Both team members contributed to the development and completion of the project.
+
+## 8. AI Assistance
+
+AI assistance was used during development for selected styling, implementation guidance, debugging, and technical explanations. Further details are documented in `AI-USE.md`.
